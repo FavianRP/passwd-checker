@@ -1,6 +1,6 @@
 # Passwd Checker
 
-* Checking the input password is a common password based on rockyou.txt 
+* Check input password whether it is common password based on rockyou.txt
 * Scoring strength of the password
 * Estimated the brute-force attack time
 
