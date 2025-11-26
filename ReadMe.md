@@ -1,12 +1,10 @@
 # Passwd Checker
-=================
 
 * Checking the input password is a common password based on rockyou.txt 
 * Scoring strength of the password
 * Estimated the brute-force attack time
 
 ## Installation
-================
 
 * Clone the repository
 * Make sure the python is already on your device
